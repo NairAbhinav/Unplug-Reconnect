@@ -1,0 +1,63 @@
+{
+  "project_info": {
+    "project_number": "731903423274",
+    "project_id": "unplug-reconnect-9cb14",
+    "storage_bucket": "unplug-reconnect-9cb14.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:731903423274:android:ef3a219bdeb8bc46a26453",
+        "android_client_info": {
+          "package_name": "com.unplugreconnect"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "731903423274-3lk17tkmv3b3odadah38j7vnne1khddn.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.unplugreconnect",
+            "certificate_hash": "3891d9e713d9e3196dc985f1c10df80cd3781b98"
+          }
+        },
+        {
+          "client_id": "731903423274-j95f5453pc9vbjdpvgcrvtj380f5d6jk.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.unplugreconnect",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "731903423274-mcr15jqa2b4s0kq9q8fp1t34mj6vevjo.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.unplugreconnect",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baaff38cabf625"
+          }
+        },
+        {
+          "client_id": "731903423274-s0pqlpf8e1othqjqtsd6da6ottgt1vb5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzk00UXFvoN_8A1LT7uVQYis3rBEFc5j0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "731903423274-s0pqlpf8e1othqjqtsd6da6ottgt1vb5.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
